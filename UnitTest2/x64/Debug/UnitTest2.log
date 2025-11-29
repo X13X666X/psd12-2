@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest2.cpp
+C:\Users\Lorn\source\repos\psd12.2\FileName.cpp(9,23): warning C4244: инициализация: преобразование "double" в "__int64", возможна потеря данных
+  (компиляция исходного файла "/UnitTest2.cpp")
+  
+     Создается библиотека C:\Users\Lorn\source\repos\psd12.2\x64\Debug\UnitTest2.lib и объект C:\Users\Lorn\source\repos\psd12.2\x64\Debug\UnitTest2.exp
+  UnitTest2.vcxproj -> C:\Users\Lorn\source\repos\psd12.2\x64\Debug\UnitTest2.dll
